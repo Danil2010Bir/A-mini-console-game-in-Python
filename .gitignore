@@ -1,0 +1,22 @@
+# Игнорируем настройки PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Игнорируем виртуальное окружение
+.venv/
+venv/
+
+# Игнорируем секреты и данные
+persons.json
+token.json
+
+# Игнорируем кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Игнорируем файлы ОС
+.DS_Store
+Thumbs.db
